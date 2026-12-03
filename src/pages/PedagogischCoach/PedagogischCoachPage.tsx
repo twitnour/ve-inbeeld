@@ -66,7 +66,7 @@ const coachingForms = [
 
 export function PedagogischCoachPage() {
   usePageMeta({
-    title: 'Pedagogische coach | VE in Beeld',
+    title: 'Pedagogisch coach | VE in Beeld',
     description:
       'Pedagogische coaching voor professionals in de peuterspeelzaal, kinderopvang en gastouderopvang — individueel, als groep, op de werkvloer of met beeldcoaching.',
   })
@@ -75,12 +75,12 @@ export function PedagogischCoachPage() {
     <>
       <PageHero
         eyebrow="Coaching"
-        title="Pedagogische coach"
+        title="Pedagogisch coach"
         lead="Als pedagogisch coach denk ik met je mee, geef ik nieuwe inzichten en help ik je om met vertrouwen en plezier te werken aan de kwaliteit van jouw pedagogisch handelen."
         breadcrumbs={[
           { label: 'Home', to: paths.home },
           { label: 'Coaching' },
-          { label: 'Pedagogische coach' },
+          { label: 'Pedagogisch coach' },
         ]}
       />
 

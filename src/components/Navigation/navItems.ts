@@ -31,7 +31,7 @@ export const navItems: NavItem[] = [
     label: 'Coaching',
     children: [
       { label: 'Beeldcoaching op maat', to: paths.beeldcoachingOpMaat },
-      { label: 'Pedagogische coach', to: paths.pedagogischCoach },
+      { label: 'Pedagogisch coach', to: paths.pedagogischCoach },
     ],
   },
   { label: 'Workshops', to: paths.workshops },
