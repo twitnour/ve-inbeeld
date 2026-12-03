@@ -31,7 +31,7 @@ export function PrivacyverklaringPage() {
         breadcrumbs={[{ label: 'Home', to: paths.home }, { label: 'Privacyverklaring' }]}
       />
 
-      <Section tone="default" width="narrow">
+      <Section tone="default">
         <h2>1. Wie is verantwoordelijk?</h2>
         <p>
           VE in Beeld is de handelsnaam waaronder Marsha Lispet zelfstandig diensten
