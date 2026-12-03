@@ -1,0 +1,21 @@
+.companyInfo {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-2xs) var(--space-sm);
+  margin: var(--space-lg) 0;
+  font-size: var(--font-size-sm);
+}
+
+.companyInfo dt {
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+
+.companyInfo dt::after {
+  content: ':';
+}
+
+.companyInfo dd {
+  margin: 0;
+  color: var(--color-text-muted);
+}
