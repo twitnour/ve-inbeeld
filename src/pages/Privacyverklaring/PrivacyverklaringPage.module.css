@@ -1,0 +1,34 @@
+.companyInfo {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-2xs) var(--space-sm);
+  margin: var(--space-lg) 0;
+  font-size: var(--font-size-sm);
+}
+
+.companyInfo dt {
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+
+.companyInfo dt::after {
+  content: ':';
+}
+
+.companyInfo dd {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+/*
+ * The global `p { max-width: 66ch }` rule is tuned for narrower
+ * single-column sections, not this page's "wide" Section — left as-is,
+ * it caps the text well short of the available width, leaving a large
+ * empty gap on the right instead of actually using the extra room.
+ * Widening it here (still well short of the full container, for
+ * readable line lengths) to a dense reference document like this one.
+ */
+.body p,
+.body ul {
+  max-width: 85ch;
+}

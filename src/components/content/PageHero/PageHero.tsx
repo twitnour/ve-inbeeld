@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { Button, type ButtonVariant } from '../../Button/Button'
 import { Section } from '../../Section/Section'
+import type { ContainerWidth } from '../../PageContainer/PageContainer'
 import { Breadcrumbs, type BreadcrumbItem } from '../Breadcrumbs/Breadcrumbs'
 import styles from './PageHero.module.css'
 
@@ -32,6 +33,8 @@ interface PageHeroProps {
    * hero used by most content pages.
    */
   visual?: ReactNode
+  /** Content width passed through to the inner Section. Defaults to 'normal'. */
+  width?: ContainerWidth
 }
 
 function ActionButton({ action, variant }: { action: PageHeroAction; variant: ButtonVariant }) {
@@ -67,6 +70,7 @@ export function PageHero({
   secondaryAction,
   breadcrumbs,
   visual,
+  width = 'normal',
 }: PageHeroProps) {
   const content = (
     <div className={styles.content}>
@@ -92,7 +96,7 @@ export function PageHero({
   )
 
   return (
-    <Section tone="default" width="normal">
+    <Section tone="default" width={width}>
       {visual ? (
         <div className={styles.grid}>
           {content}
