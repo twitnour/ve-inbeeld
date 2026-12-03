@@ -29,9 +29,10 @@ export function PrivacyverklaringPage() {
         title="Privacyverklaring"
         lead="VE in Beeld gaat zorgvuldig om met persoonsgegevens. In deze privacyverklaring lees je welke gegevens kunnen worden verwerkt, waarom dat gebeurt en welke rechten je hebt."
         breadcrumbs={[{ label: 'Home', to: paths.home }, { label: 'Privacyverklaring' }]}
+        width="wide"
       />
 
-      <Section tone="default">
+      <Section tone="default" width="wide">
         <h2>1. Wie is verantwoordelijk?</h2>
         <p>
           VE in Beeld is de handelsnaam waaronder Marsha Lispet zelfstandig diensten
