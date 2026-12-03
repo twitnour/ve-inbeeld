@@ -33,6 +33,7 @@ export function PrivacyverklaringPage() {
       />
 
       <Section tone="default" width="wide">
+        <div className={styles.body}>
         <h2>1. Wie is verantwoordelijk?</h2>
         <p>
           VE in Beeld is de handelsnaam waaronder Marsha Lispet zelfstandig diensten
@@ -323,6 +324,7 @@ export function PrivacyverklaringPage() {
         <p>
           <strong>Laatste wijziging:</strong> 3 december 2026
         </p>
+        </div>
       </Section>
     </>
   )
